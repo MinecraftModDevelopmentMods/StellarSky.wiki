@@ -1,0 +1,1 @@
+Stellar Sky can also be customized using some resourcepacks.
