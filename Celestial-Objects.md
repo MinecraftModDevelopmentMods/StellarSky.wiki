@@ -32,19 +32,22 @@ Stellar Sky follows _the reality_, so don't be shocked when you see the Moon so 
 ## Phase
 Phase of the moon follows from the angle between the Sun and the Moon.
 
-So it's new moon when they are so close, half moon when they are , full moon when they are on opposite.
+So it's new moon when they are so close, half moon when they are perpendicular, full moon when they are at the opposite.
+
+For more information, pay attention to [the Moon's life cycle](https://en.wikipedia.org/wiki/Lunar_phase).
 
 # Milky Way
 ![Milky way among the stars](http://imgur.com/X119kUs.png)
 
-There is also Milky way on the night sky of Stellar Sky. It was added on the version 
+There is also Milky way on the night sky of Stellar Sky. It was added on the version 0.1.22 - which is ancient for now.
 
+On Stellar Sky, It's just for the looks.
 
 
 # Deep Sky Objects
 (Picture pending)
 Deep Sky Objects are Astronomical Objects other than individual stars and Solar System objects.
 
-In most case, they are clusters, galaxies, or nebulae.
+In most case, they are either clusters, galaxies, or nebulae.
 
-Some of the deep sky objects can be seen on Stellar Sky, by either naked eye, or telescopes added by other mods.
+Some of the deep sky objects can be seen on Stellar Sky by either naked eye or with telescopes added by other mods.
