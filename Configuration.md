@@ -1,0 +1,11 @@
+# Quality vs Frame Per Second
+Because performance has ever been a problem since Stellar Sky got out, there are several configuration options to control it.
+
+## Magnitude Limit
+Magnitude Limit or Mag_Limit specifies the limit magnitude of the naked eye.
+
+Since there are more faint stars than bright stars, increasing limit magnitude a bit can improve FPS very much.
+
+# Cosmetics
+
+# Day Cycle Control
