@@ -1,4 +1,6 @@
-### Welcome to Stellar Sky mod wiki!
+# Welcome to Stellar Sky mod wiki!
+
+![Night Sky with Stellar Sky](http://imgur.com/X119kUs.png)
 
 Stellar Sky transforms the Minecraft sky into much fancier and more realistic one.
 
