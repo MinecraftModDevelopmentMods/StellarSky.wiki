@@ -9,7 +9,7 @@ ___
 # Main Config Categories
 
 ## Client Config
-This category contains settings for client. Most of the performance settings and cosmetic settings come here. Most of these can be changed in-game, while playing via either [[gui config|Gui Config]] or [[overlay config|Overlay Config]].
+This category contains settings for client. Most of the performance settings and cosmetic settings come here. Most of these can be changed in-game, while playing via either [[gui config|GUI Config]] or [[overlay config|Overlay Config]].
 
 ## Server(Common) Config
 This category contains settings for server. In minecraft, there's a server on singleplayer as well, which is why it's called common category as well.
