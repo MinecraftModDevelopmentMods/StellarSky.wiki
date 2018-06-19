@@ -1,4 +1,4 @@
-There are some HUD Overlays added by Stellar Sky. It can be opened/manipulated on the screen. **Press 'U'** to pop up the detailed screen.
+There are some [HUD Overlays](https://github.com/Abastro/StellarAPI/wiki/HUD-Overlay) added by Stellar Sky. It can be opened/manipulated on the screen. **Press 'U'** to pop up the detailed screen.
 
 ## Clock Overlay
 ![Clock Overlay on day scene](http://imgur.com/JgoKKgq.png)
